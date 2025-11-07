@@ -1,0 +1,6 @@
+Flask
+Flask-Cors
+numpy
+python-dotenv
+google-generativeai
+pandas
